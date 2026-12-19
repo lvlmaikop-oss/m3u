@@ -477,7 +477,14 @@ http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
 #EXTINF:-1 tvg-id="pervy-info-by" tvg-logo="https://iptvx.one/picons/pervy-info-by.png" group-title="Новостные",Первый информационный HD
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w868240704_b5160000_sleng.m3u8
-
+#EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/VcFWdCwf/image-49.png" group-title="🌐 Региональное ТВ 🌐", Кубань 24
+#EXTGRP:🌐 Региональное ТВ 🌐
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Sa
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
+#EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/JFjynx8S/image-16.png" group-title="🌐 Региональное ТВ 🌐", Краснодар HD
+#EXTGRP:🌐 Региональное ТВ 🌐
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_KRDAR_KRASNODAR/variant.m3u8
 #EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/MkJGC2Xw/image-49.png" group-title="🌐 Региональное ТВ 🌐", 1 Республиканский
 #EXTGRP:🌐 Региональное ТВ 🌐
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
@@ -1060,11 +1067,6 @@ https://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_KOLYMA/variant.m3u8
 https://s97982.cdn.ngenix.net/hls/CH_R27_6TVKMS/variant.m3u8
 #EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/sdZLQrXz/image-48.png" group-title="🌐 Региональное ТВ 🌐", Котлас ТВ
 
-
-#EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/JFjynx8S/image-16.png" group-title="🌐 Региональное ТВ 🌐", Краснодар HD
-#EXTGRP:🌐 Региональное ТВ 🌐
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_KRDAR_KRASNODAR/variant.m3u8
 #EXTINF:-1 tvg-name="Крик ТВ" tvg-logo="https://i.ibb.co/3YcPTGjf/image-17.png" group-title="🌐 Региональное ТВ 🌐", Крик ТВ
 #EXTGRP:🌐 Региональное ТВ 🌐
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
@@ -1086,10 +1088,6 @@ https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_KTVLUCH/variant.m3u8
 #EXTGRP:🌐 Региональное ТВ 🌐
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Sa
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_KTRK/variant.m3u8
-#EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/VcFWdCwf/image-49.png" group-title="🌐 Региональное ТВ 🌐", Кубань 24
-#EXTGRP:🌐 Региональное ТВ 🌐
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Sa
-https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 #EXTINF:-1 tvg-id="" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="" tvg-logo="https://i.ibb.co/ZpgtkMYq/image-50.png" group-title="🌐 Региональное ТВ 🌐", Кузбасс 1
 #EXTGRP:🌐 Региональное ТВ 🌐
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
